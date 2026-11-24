@@ -14,6 +14,10 @@
 ### Featured projects
 | Project | What it shows |
 |---|---|
+| [pii-guard](https://github.com/awf-cpu/pii-guard) | Masks Brazilian PII (CPF, CNPJ, court case numbers, phone, e-mail) with check-digit validation before text reaches an LLM |
+| [release-gate](https://github.com/awf-cpu/release-gate) | Deploy gate: tests, mutation testing, atomic release, smoke check and automatic rollback |
+| [whatsapp-intake-demo](https://github.com/awf-cpu/whatsapp-intake-demo) | Guarded intake bot: output guardrails, human handoff, honest about being automated |
+| [financas-pessoais](https://github.com/awf-cpu/financas-pessoais) | Self-hosted personal finance analyzer (FastAPI, OFX/CSV/PDF/IMAP ingestion, PWA) |
 | [rag-document-qa](https://github.com/awf-cpu/rag-document-qa) | RAG over documents: embeddings, vector search and grounded answers with citations |
 | [tool-using-agent](https://github.com/awf-cpu/tool-using-agent) | An AI agent that uses tools in a reason → act loop |
 | [mini-llm-router](https://github.com/awf-cpu/mini-llm-router) | LLM gateway: task-based routing, fallbacks, caching and cost/latency logging |
