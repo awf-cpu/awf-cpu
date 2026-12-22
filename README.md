@@ -22,6 +22,8 @@
 | [release-gate](https://github.com/awf-cpu/release-gate) | Deploy gate: tests, mutation testing, atomic release, smoke check and automatic rollback |
 | [whatsapp-intake-demo](https://github.com/awf-cpu/whatsapp-intake-demo) | Guarded intake bot: output guardrails, human handoff, honest about being automated |
 | [botconversa-twenty-bridge](https://github.com/awf-cpu/botconversa-twenty-bridge) | Idempotent CSV/API migration bridge to self-hosted Twenty CRM with dry-run, deduplication and SHA-256 audit logs |
+| [svg-carousel-engine](https://github.com/awf-cpu/svg-carousel-engine) | Deterministic local-first SVG-to-PNG editorial carousel generator in Node.js with schema validation, visual diff and path-jail security |
+| [Insta-resume](https://github.com/awf-cpu/Insta-resume) | Self-hosted PWA + FastAPI + Docker app that extracts transcript, key frames and AI summaries from shared short-form videos |
 | [samsung-health-ai-pipeline](https://github.com/awf-cpu/samsung-health-ai-pipeline) | Modular Python ETL & analytics pipeline converting Samsung Health / Google Fit exports into local SQLite metrics and LLM-ready JSON summaries |
 | [teleprompter-pwa](https://github.com/awf-cpu/teleprompter-pwa) | Zero-dependency, offline-first Teleprompter PWA with in-browser camera recording and Wake Lock, live at [awf-cpu.github.io/teleprompter-pwa](https://awf-cpu.github.io/teleprompter-pwa/) |
 | [financas-pessoais](https://github.com/awf-cpu/financas-pessoais) | Self-hosted personal finance analyzer (FastAPI, OFX/CSV/PDF/IMAP ingestion, PWA) |
