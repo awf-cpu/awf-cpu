@@ -2,7 +2,7 @@
 
 **AI Engineer & Full-Stack Developer · Law degree.** I design and ship AI systems end to end (LLM orchestration, AI agents, computer-use bridges, AppSec, RAG, voice AI, WebRTC), from architecture to production, in domains where accuracy, auditability and compliance matter.
 
-- 🛠️ Built single-handedly a **multi-tenant legal AI platform now in production**: WhatsApp intake, LLM agents with output guardrails, document pipeline, court-deadline tracking, staged deploys with automated gates and rollback
+- 🛠️ Built single-handedly a **legal AI platform now in production**: WhatsApp intake, LLM agents with output guardrails, document pipeline, court-deadline tracking, staged deploys with automated gates and rollback
 - 🔭 Focus: LLMs, AI agents, computer-use safety, supply-chain security, RAG, local-first AI, full-stack TypeScript/Python apps
 - ⚖️ Trained in law: I turn regulation (LGPD and professional rules) into code-level guardrails
 - 🌎 Open to **remote** AI engineering roles, contracts and open-source work
