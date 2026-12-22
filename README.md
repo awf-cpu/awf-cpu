@@ -1,10 +1,10 @@
 # Hi, I'm André William Feix 👋
 
-**AI Engineer & Full-Stack Developer · Lawyer (OAB/SC 56.213).** I design and ship AI systems end to end (LLM orchestration, AI agents, computer-use bridges, AppSec, RAG, voice AI, WebRTC), from architecture to production, in domains where accuracy, auditability and compliance matter.
+**AI Engineer & Full-Stack Developer · Law degree.** I design and ship AI systems end to end (LLM orchestration, AI agents, computer-use bridges, AppSec, RAG, voice AI, WebRTC), from architecture to production, in domains where accuracy, auditability and compliance matter.
 
 - 🛠️ Built single-handedly a **multi-tenant legal AI platform now in production**: WhatsApp intake, LLM agents with output guardrails, document pipeline, court-deadline tracking, staged deploys with automated gates and rollback
 - 🔭 Focus: LLMs, AI agents, computer-use safety, supply-chain security, RAG, local-first AI, full-stack TypeScript/Python apps
-- ⚖️ Lawyer by training: I turn regulation (LGPD, bar-association rules) into code-level guardrails
+- ⚖️ Trained in law: I turn regulation (LGPD and professional rules) into code-level guardrails
 - 🌎 Open to **remote** AI engineering roles, contracts and open-source work
 - 🗣️ Portuguese (native) · English (professional working)
 
@@ -21,7 +21,6 @@
 | [pii-guard](https://github.com/awf-cpu/pii-guard) | Masks Brazilian PII (CPF, CNPJ, court case numbers, phone, e-mail) with check-digit validation before text reaches an LLM |
 | [release-gate](https://github.com/awf-cpu/release-gate) | Deploy gate: tests, mutation testing, atomic release, smoke check and automatic rollback |
 | [whatsapp-intake-demo](https://github.com/awf-cpu/whatsapp-intake-demo) | Guarded intake bot: output guardrails, human handoff, honest about being automated |
-| [botconversa-twenty-bridge](https://github.com/awf-cpu/botconversa-twenty-bridge) | Idempotent CSV/API migration bridge to self-hosted Twenty CRM with dry-run, deduplication and SHA-256 audit logs |
 | [svg-carousel-engine](https://github.com/awf-cpu/svg-carousel-engine) | Deterministic local-first SVG-to-PNG editorial carousel generator in Node.js with schema validation, visual diff and path-jail security |
 | [Insta-resume](https://github.com/awf-cpu/Insta-resume) | Self-hosted PWA + FastAPI + Docker app that extracts transcript, key frames and AI summaries from shared short-form videos |
 | [samsung-health-ai-pipeline](https://github.com/awf-cpu/samsung-health-ai-pipeline) | Modular Python ETL & analytics pipeline converting Samsung Health / Google Fit exports into local SQLite metrics and LLM-ready JSON summaries |
@@ -40,18 +39,5 @@
 ### How I work
 Small, reversible releases · tests that prove they can fail (mutants) · logs you can audit · data stays where the law says it should.
 
-### Work with me / Services
-Through **Pindorama Tecnologia** (Florianópolis, Brazil) I build custom AI systems and integrations for companies and law firms:
-
-- **WhatsApp service agents** with compliance guardrails (LGPD, bar-association rules)
-- **Self-hosted CRM migrations & automation** (Twenty CRM, WhatsApp, workflows)
-- **RAG over your documents**, with source citations and privacy by design
-- **Document, workflow and deadline automation**
-- **LLM routing with cost control** (right model per task, caching, spend audit)
-- **Local-first AI**, keeping sensitive data in-house when it cannot leave the company
-
-Proof: a multi-tenant legal AI platform in production, built solo. To talk about a project, message me on [LinkedIn](https://www.linkedin.com/in/andrefeix) or write to andrefeix777@gmail.com.
-
 ### Reach me
 - LinkedIn: https://www.linkedin.com/in/andrefeix
-- Email: andrefeix777@gmail.com
